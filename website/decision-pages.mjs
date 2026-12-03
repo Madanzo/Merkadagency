@@ -46,7 +46,7 @@ const linkList = links => list(shopLinks(links));
 // Same accessible table pattern as value-comparison.mjs.
 function comparisonTable(id, caption, columns, rows) {
  return `<div class="comparison-scroll" role="region" aria-labelledby="${id}" tabindex="0">
-<table><caption id="${id}">${caption}</caption>
+<table class="wide-comparison"><caption id="${id}">${caption}</caption>
 <thead><tr>${columns.map(label => `<th scope="col">${label}</th>`).join('')}</tr></thead>
 <tbody>${rows.map(([label, ...cells]) => `<tr><th scope="row">${label}</th>${cells.map(cell =>
  `<td>${cell.startsWith('Yes') || cell.startsWith('Sí') ? '<span aria-hidden="true">✓</span> ' : ''}${cell}</td>`,
