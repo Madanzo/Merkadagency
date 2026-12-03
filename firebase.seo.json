@@ -53,7 +53,7 @@
         ]
       },
       {
-        "regex": "^/(?:index(?:[.]html)?|contact(?:[.]html)?|services/(?:website-development|marketing-for-(?:wrap|ppf|tint|ceramic-coating|detailing)-shops|wrap-shop-crm)(?:[.]html)?|work/phantom-wraps(?:[.]html)?|resources/website-brief(?:[.]html)?|legal/(?:privacy|terms)(?:[.]html)?|es(?:[.]html|/servicios/(?:crm-para-talleres|marketing-para-talleres(?:-ppf)?)(?:[.]html)?|/proyectos/phantom-wraps(?:[.]html)?)?|404(?:[.]html)?)?/?$",
+        "regex": "^/(?:index(?:[.]html)?|contact(?:[.]html)?|pricing(?:[.]html)?|services/(?:website-development|marketing-for-(?:wrap|ppf|tint|ceramic-coating|detailing)-shops|wrap-shop-crm)(?:[.]html)?|work/phantom-wraps(?:[.]html)?|resources/(?:website-brief|shop-marketing-and-crm-faq|shop-crm-vs-spreadsheets-and-generic-crms|managed-marketing-vs-shop-software-vs-agency|alternatives-to-a-general-marketing-agency)(?:[.]html)?|legal/(?:privacy|terms)(?:[.]html)?|es(?:[.]html|/servicios/(?:crm-para-talleres|precios|marketing-para-talleres(?:-(?:ppf|polarizado|recubrimiento-ceramico|detallado))?)(?:[.]html)?|/recursos/(?:preguntas-frecuentes-marketing-y-crm|crm-para-talleres-vs-hojas-de-calculo|marketing-gestionado-vs-software-vs-agencia|alternativas-a-una-agencia-de-marketing-general)(?:[.]html)?|/proyectos/phantom-wraps(?:[.]html)?)?|404(?:[.]html)?)?/?$",
         "headers": [
           {
             "key": "Content-Security-Policy",
