@@ -1,6 +1,7 @@
 import { crmPath, marketingPath, phantomPath, shopLinks, shopTypes, verticalLinks, verticalPages, withShopPositioning } from './shop-pages.mjs';
 import { spanishPages } from './spanish.mjs';
 import { valueComparison } from './value-comparison.mjs';
+import { agencyAlternativesPath, crmComparisonPath, decisionLinks, decisionPages, faqPath, partnerComparisonPath, pricingPath } from './decision-pages.mjs';
 
 export const origin = 'https://merkadagency.com';
 export const email = 'camilo.reyna@merkadagency.com';
@@ -35,6 +36,7 @@ ${contactLink}
 </div>
 ${valueComparison('en')}
 <h2>Find marketing and CRM for your specialty</h2><ul>${shopLinks(verticalLinks).map(link => `<li>${link}</li>`).join('')}</ul>
+<h2>Compare pricing and options</h2><ul>${shopLinks(decisionLinks).map(link => `<li>${link}</li>`).join('')}</ul>
 <h2>Need a website on its own?</h2><p>Explore <a href="/services/website-development">website development</a> for a new site or redesign, or use the <a href="/resources/website-brief">website brief</a> to plan what you need.</p>`},
 {path:'/services/website-development',title:'Websites for Wrap, PPF, Tint, Ceramic Coating & Detailing Shops | MerkadAgency',description:`Plan a new website or redesign for ${shopTypes}. Explore project scope, buyer questions and how to get started.`,heading:'Websites for automotive shops.',accent:'for automotive shops.',body:`
 <p class="intro">Show your work, explain your services, and tell customers what to send for a quote. Camilo also takes website inquiries from other businesses.</p>
@@ -97,7 +99,8 @@ ${contactLink}
 <h2>Frequently asked questions</h2>
 <details><summary>Can I start with just a website?</summary><p>Yes. Explore <a href="/services/website-development">website development</a> for a website-only project. The written scope sets the pages, content, and functions included.</p></details>
 <details><summary>Can we work with my existing website?</summary><p>Share your current URL, examples of the jobs you want to feature, and how you handle quote requests today. Camilo can review which pages to keep and what needs to change.</p></details>
-<p>See how Camilo’s own shop presents its work on the <a href="/work/phantom-wraps">Phantom Wraps project page</a>.</p>`},
+<p>See how Camilo’s own shop presents its work on the <a href="/work/phantom-wraps">Phantom Wraps project page</a>.</p>
+<p>Compare <a href="${pricingPath}">pricing</a>, read the <a href="${faqPath}">shop marketing and CRM FAQ</a>, or weigh <a href="${partnerComparisonPath}">managed marketing against shop software and a typical agency</a> and other <a href="${agencyAlternativesPath}">alternatives to a general marketing agency</a>.</p>`},
 {
  path: crmPath,
  title: 'CRM for Wrap, PPF, Tint, Ceramic Coating & Detailing Shops | MerkadAgency',
@@ -125,7 +128,8 @@ ${valueComparison('en')}
 <h2>Frequently asked questions</h2>
 <details><summary>Can my shop use its existing website?</summary><p>Email Camilo with your current URL and how you receive quote requests. Discuss what’s required to connect the website to the CRM.</p></details>
 <details><summary>Whose email account sends messages?</summary><p>Your shop connects its own Resend account and sends from its verified domain.</p></details>
-<p>Explore <a href="${marketingPath}">shop marketing</a> if you also need help with your site, or see how Camilo uses the CRM at <a href="${phantomPath}">Phantom Wraps &amp; Coatings</a>.</p>`,
+<p>Explore <a href="${marketingPath}">shop marketing</a> if you also need help with your site, or see how Camilo uses the CRM at <a href="${phantomPath}">Phantom Wraps &amp; Coatings</a>.</p>
+<p>Compare <a href="${pricingPath}">pricing</a>, see how the CRM compares with <a href="${crmComparisonPath}">spreadsheets and generic CRMs</a>, or read the <a href="${faqPath}">shop marketing and CRM FAQ</a>.</p>`,
 },
 {path:'/work/phantom-wraps',title:'Phantom Wraps & Coatings Website & CRM | MerkadAgency',description:'See the website and CRM used at Phantom Wraps & Coatings, Camilo Reyna’s Austin wrap shop, and its silver-to-pink GMC Sierra project.',heading:'Phantom Wraps and Coatings',body:`
 <p class="intro">Phantom Wraps &amp; Coatings is Camilo Reyna’s own wrap shop in Austin. MerkadAgency built the shop’s website, and Camilo uses the <a href="/services/wrap-shop-crm">MerkadAgency CRM</a> there for leads, quote intake, and email.</p>
@@ -149,7 +153,7 @@ ${wrapContactLink}
 <h2>Start with a short project summary</h2><ul><li>Your shop name, service area, and the work you want to show.</li><li>Your current website URL, if you have one.</li><li>How you receive quote requests and who follows up.</li><li>The main things visitors should understand or be able to do.</li></ul><p>You do not need a finished brief. If useful, add your main priorities, a budget range and a preferred timeframe for discussion. These details are not an agreed price or delivery date.</p>
 <h2 id="after-you-email" tabindex="-1">What happens after you email?</h2><p>Your inquiry starts a scope discussion; it is not a booking or an agreement to begin work.</p><ol><li><strong>Clarify the request.</strong> Camilo may ask about your audience, current website, priority pages, content and the problem you want to solve. Open questions are welcome.</li><li><strong>Define the proposed work.</strong> Discuss the pages and functions, what to preserve, who supplies and approves content, and the review and launch checks. Separate essential work from later ideas.</li><li><strong>Confirm the agreement.</strong> Before work begins, agree scope, price, timing, payment arrangements and responsibilities in writing. Ask about anything still undecided rather than assuming it is included.</li></ol>
 <h2>Before agreeing to a project</h2><p>Clarify the pages and functions, content responsibilities, review process, price, timing and handover in writing. Camilo confirms invoicing and payment arrangements directly after scope is agreed. This website does not collect payments.</p>
-<h2>Prefer to prepare more detail?</h2><p>Use the <a href="/resources/website-brief">website brief and redesign guide</a>, or explore <a href="/services/marketing-for-wrap-shops">shop marketing</a>, the <a href="/services/wrap-shop-crm">shop CRM</a>, and <a href="/services/website-development">website development</a>.</p>
+<h2>Prefer to prepare more detail?</h2><p>Use the <a href="/resources/website-brief">website brief and redesign guide</a>, or explore <a href="/services/marketing-for-wrap-shops">shop marketing</a>, the <a href="/services/wrap-shop-crm">shop CRM</a>, and <a href="/services/website-development">website development</a>.</p><p>Check <a href="${pricingPath}">pricing</a> or the <a href="${faqPath}">shop marketing and CRM FAQ</a> before you email.</p>
 <h2 id="email-without-app" tabindex="-1">If the email button does not open your app</h2><p>Copy <strong data-email-address>${email}</strong> into your preferred email service. Use the subject “Shop inquiry” and include whichever details you know.</p>
 <div class="panel email-tools" data-email-tools><h3>Optional questions for your email</h3><p>Paste these questions into your email and answer whichever details you know. You can also start with your own questions.</p><pre class="email-brief" data-email-brief>${wrapInquiryBody}</pre><div class="email-actions" data-email-actions hidden><button type="button" data-copy-email="address">Copy email address</button><button type="button" data-copy-email="brief">Copy brief questions</button></div><p class="small email-copy-status" role="status" data-email-copy-status></p></div>
 <p>Do not include passwords, payment details or sensitive customer records. For privacy requests, see our <a href="/legal/privacy">privacy information</a>.</p>`},
@@ -157,4 +161,4 @@ ${wrapContactLink}
 {path:'/legal/terms',title:'Website & CRM Offer Terms | MerkadAgency',description:'Terms for MerkadAgency’s shop marketing, website development and CRM offers. Scope, pricing and responsibilities are confirmed in writing.',heading:'Website information and project terms.',body:`<p>MerkadAgency offers marketing and a CRM license for ${shopTypes}, as well as website development. Websites start at $500. The CRM license is $1,500 setup + $800/month.</p><h2>Project agreements</h2><p>Scope, price, timing, deliverables and ongoing responsibilities require a separate written agreement. This website does not promise a particular delivery date, search ranking, lead volume or revenue result.</p><h2>Planning resources</h2><p>The website brief guide is general planning information. Adapt it to your project and confirm requirements before commissioning work.</p><h2>Contact</h2><p>Email <a href="mailto:${email}">${email}</a> about your project or CRM license. MerkadAgency is based at ${addressLine}.</p>`}
 ];
 
-export const pages = [...englishPages, ...verticalPages(contactLink), ...spanishPages(email)].map(withShopPositioning);
+export const pages = [...englishPages, ...verticalPages(contactLink), ...decisionPages(contactLink), ...spanishPages(email)].map(withShopPositioning);

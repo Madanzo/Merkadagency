@@ -2,6 +2,7 @@ import { JSDOM } from 'jsdom';
 import { address, email, origin } from '../../website/content.mjs';
 import { crmPath, marketingPath } from '../../website/shop-pages.mjs';
 import { spanishCrm, spanishHome, spanishMarketing } from '../../website/spanish.mjs';
+import { pricingPath } from '../../website/decision-pages.mjs';
 
 const organizationId = origin + '/#organization';
 const websitePath = '/services/website-development';
@@ -31,6 +32,8 @@ export function pageSchema(page, fallback) {
   '/': [websiteOffer, crmOffer],
   [marketingPath]: [websiteOffer],
   [crmPath]: [crmOffer],
+  // Only the two approved prices; managed marketing has no published price.
+  [pricingPath]: [websiteOffer, crmOffer],
   [websitePath]: fallback ? [] : [websiteOffer],
  }[enPath];
  const nodes = [{
