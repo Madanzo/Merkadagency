@@ -29,6 +29,8 @@ dist-ssr/
 .env
 .env.local
 .env.production
+.env.*
+!.env.example
 
 # System files
 .DS_Store
@@ -62,3 +64,15 @@ gha-creds-*.json
 # Local browser QA output
 /test-results/
 /playwright-report/
+
+# Secrets and credentials (CAM-454): never commit these
+*.pem
+*.key
+*.p12
+*service-account*.json
+serviceAccountKey*.json
+server/serviceAccountKey*.json
+
+# Local agent config (CAM-454): copy .mcp.example.json to .mcp.json locally
+.claude/settings.local.json
+.mcp.json
