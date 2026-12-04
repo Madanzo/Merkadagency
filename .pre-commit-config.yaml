@@ -1,0 +1,9 @@
+# Secret scanning before each commit (CAM-454). Setup on a Mac:
+#   brew install pre-commit gitleaks
+#   pre-commit install
+# See docs/AGENT-SECURITY.md.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks

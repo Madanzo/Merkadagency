@@ -1,0 +1,20 @@
+# Codex project config (CAM-454). See docs/AGENT-SECURITY.md.
+#
+# Codex loads a project-level .codex/config.toml only after you mark the
+# project as trusted. Until then these settings do not apply, so keep the same
+# values in your user config or pass them on the command line.
+#
+# Ask before acting outside the sandbox. Never run with --yolo or
+# --dangerously-bypass-approvals-and-sandbox in this repo.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false
+
+# File deny-globs (for example .env*, *.pem, *.key, service-account JSON) are
+# NOT configured here. The syntax could not be checked against the official
+# config reference for this PR, and openai/codex#22179 reports that the
+# documented filesystem deny-globs did not block reads in codex-cli 0.130.0.
+# Until that is fixed and confirmed, the rule in AGENTS.md ("never read secret
+# files") and the gitignore entries are the guardrail for Codex.

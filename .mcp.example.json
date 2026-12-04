@@ -1,0 +1,13 @@
+{
+  "_comment": "OPT-IN, LOCAL ONLY. Do not commit a .mcp.json. To use: copy this file to .mcp.json (gitignored), approve each server yourself when your agent asks, and read docs/MCP.md first. Never point these servers at an admin service-account key.",
+  "mcpServers": {
+    "merkadagency-contracts": {
+      "command": "node",
+      "args": ["server/merkadagency-contracts-mcp.js"]
+    },
+    "merkadagency-crm": {
+      "command": "node",
+      "args": ["server/merkadagency-crm-mcp.js"]
+    }
+  }
+}
