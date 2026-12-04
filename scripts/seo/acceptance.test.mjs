@@ -17,7 +17,8 @@ test('Compatible fallback keeps routes and disabled features without new long-fo
  execFileSync('node',['scripts/seo/verify.mjs','dist-rollback']);
 });
 test('Only retained URLs are emitted; obsolete proof and resources cannot be fetched from this artifact',async()=>{
- assert.deepEqual((await readdir('dist-site/resources')),['website-brief.html']);
+ assert.deepEqual((await readdir('dist-site/resources')).sort(),pages.filter(p=>p.path.startsWith('/resources/')).map(p=>p.path.slice('/resources/'.length)+'.html').sort());
+ for(const obsolete of ['cannabis-marketing-playbook.html','contractor-lead-gen-guide.html','ecommerce-automation-blueprint.html','medspa-automation-checklist.html'])assert(!(await readdir('dist-site/resources')).includes(obsolete));
  assert(!((await readdir('dist-site')).includes('case-studies')));
  const errorPage = await get('404.html');
  assert.match(errorPage, /noindex,nofollow/);

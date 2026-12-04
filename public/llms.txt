@@ -15,6 +15,25 @@ Address: 12320 Alameda Trace Cir, Austin, TX 78727
 - [Phantom Wraps & Coatings](https://merkadagency.com/work/phantom-wraps): The website and CRM used at Camilo Reyna's Austin shop.
 - [Contact](https://merkadagency.com/contact)
 
+## Pricing, FAQ and comparisons
+
+- [Pricing](https://merkadagency.com/pricing): Websites start at $500. The CRM license is $1,500 setup + $800/month. Managed-marketing scope and price are agreed in writing and not published.
+- [Shop marketing and CRM FAQ](https://merkadagency.com/resources/shop-marketing-and-crm-faq): CRM scope, portfolio websites, local search, quote follow-up, email from the shop's domain, Spanish support, pricing and what MerkadAgency does not promise.
+- [Shop CRM vs spreadsheets and generic CRMs](https://merkadagency.com/resources/shop-crm-vs-spreadsheets-and-generic-crms): Category comparison for tracking quote requests.
+- [Managed marketing vs shop software vs a typical agency](https://merkadagency.com/resources/managed-marketing-vs-shop-software-vs-agency): One partner for ads, Google Business Profile, reviews, follow-up and the CRM, compared by category.
+- [Alternatives to a general marketing agency](https://merkadagency.com/resources/alternatives-to-a-general-marketing-agency): Options for vehicle-service shops: in-house, website only, CRM license or one shop-focused partner.
+
+## Facts digest
+
+- Serves vehicle wrap, PPF, window tint, ceramic coating and auto detailing shops in the United States; works in English and Spanish.
+- Websites start at $500. The written agreement sets the final scope, price and timing.
+- The CRM license is $1,500 setup + $800/month. It includes website leads and contacts, a sales pipeline, quotes and invoices, review requests, email campaigns, click-to-call, and staff access and branding.
+- CRM email is sent from the shop's verified domain through the shop's own Resend account.
+- Managed marketing (ads, Google Business Profile, reviews and follow-up, with the CRM included) is scoped and priced in writing.
+- Coming soon, not available yet: AI receptionist and promotional calls with customer consent.
+- Phantom Wraps & Coatings is Camilo Reyna's own Austin shop; MerkadAgency built its website and it uses the MerkadAgency CRM.
+- MerkadAgency does not promise a delivery date, search ranking, lead volume or revenue result. The website has no forms or analytics and does not collect payments; contact is by email.
+
 ## Legal
 
 - [Privacy & Contact Information](https://merkadagency.com/legal/privacy)
@@ -34,3 +53,11 @@ Address: 12320 Alameda Trace Cir, Austin, TX 78727
 - [CRM para talleres](https://merkadagency.com/es/servicios/crm-para-talleres)
 - [Proyecto Phantom Wraps](https://merkadagency.com/es/proyectos/phantom-wraps)
 - [Marketing y CRM para talleres de PPF](https://merkadagency.com/es/servicios/marketing-para-talleres-ppf)
+- [Marketing y CRM para talleres de polarizado](https://merkadagency.com/es/servicios/marketing-para-talleres-polarizado)
+- [Marketing y CRM para talleres de recubrimiento cerámico](https://merkadagency.com/es/servicios/marketing-para-talleres-recubrimiento-ceramico)
+- [Marketing y CRM para talleres de detallado automotriz](https://merkadagency.com/es/servicios/marketing-para-talleres-detallado)
+- [Precios](https://merkadagency.com/es/servicios/precios)
+- [Preguntas frecuentes sobre marketing y CRM](https://merkadagency.com/es/recursos/preguntas-frecuentes-marketing-y-crm)
+- [CRM para talleres vs hojas de cálculo y CRM genéricos](https://merkadagency.com/es/recursos/crm-para-talleres-vs-hojas-de-calculo)
+- [Marketing gestionado vs software para talleres vs agencia típica](https://merkadagency.com/es/recursos/marketing-gestionado-vs-software-vs-agencia)
+- [Alternativas a una agencia de marketing general](https://merkadagency.com/es/recursos/alternativas-a-una-agencia-de-marketing-general)

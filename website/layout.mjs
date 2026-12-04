@@ -1,6 +1,7 @@
 import {addressLine, contactLink, email, pages} from './content.mjs';
 import {crmPath, marketingPath, shopLinks, verticalLinks, verticalLinksEs} from './shop-pages.mjs';
 import {spanishContact, spanishCrm, spanishHome, spanishMarketing, spanishPhantom} from './spanish.mjs';
+import {faqPath, pricingPath, spanishFaq, spanishPricing} from './decision-pages.mjs';
 
 const escape = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const navigation = [['/','Home'],[marketingPath,'Marketing'],[crmPath,'CRM'],['/services/website-development','Website development'],['/resources/website-brief','Website brief'],['/contact','Contact']];
@@ -25,7 +26,7 @@ export function header(page) {
 export function footer(page) {
  const es = page.lang === 'es';
  const specialties = shopLinks(es ? verticalLinksEs : verticalLinks).join('');
- return `<footer class="site-footer"><div class="footer-inner"><div><p class="footer-brand">MerkadAgency <span>· ${es ? 'Marketing y CRM para talleres' : 'Marketing and CRM for automotive shops'}</span></p><a href="mailto:${email}">${email}</a><p>${addressLine}</p></div><nav aria-label="${es ? 'Especialidades' : 'Shop specialties'}">${specialties}</nav><nav aria-label="${es ? 'Información legal' : 'Legal'}"><a href="/legal/privacy" hreflang="en">${es ? 'Privacidad (inglés)' : 'Privacy'}</a><a href="/legal/terms" hreflang="en">${es ? 'Términos (inglés)' : 'Website terms'}</a></nav></div></footer>`;
+ return `<footer class="site-footer"><div class="footer-inner"><div><p class="footer-brand">MerkadAgency <span>· ${es ? 'Marketing y CRM para talleres' : 'Marketing and CRM for automotive shops'}</span></p><a href="mailto:${email}">${email}</a><p>${addressLine}</p></div><nav aria-label="${es ? 'Especialidades' : 'Shop specialties'}">${specialties}</nav><nav aria-label="${es ? 'Precios y respuestas' : 'Pricing and answers'}"><a href="${es ? spanishPricing : pricingPath}">${es ? 'Precios' : 'Pricing'}</a><a href="${es ? spanishFaq : faqPath}">${es ? 'Preguntas frecuentes' : 'FAQ'}</a></nav><nav aria-label="${es ? 'Información legal' : 'Legal'}"><a href="/legal/privacy" hreflang="en">${es ? 'Privacidad (inglés)' : 'Privacy'}</a><a href="/legal/terms" hreflang="en">${es ? 'Términos (inglés)' : 'Website terms'}</a></nav></div></footer>`;
 }
 
 function heading(page) {

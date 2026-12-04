@@ -58,7 +58,9 @@ const verticals = [
 export const verticalLinks = verticals.map(({ slug, label }) => [`/services/marketing-for-${slug}-shops`, label]);
 export const verticalLinksEs = [
  ['/es/servicios/marketing-para-talleres-ppf', 'Película de protección de pintura (PPF)'],
- ...verticalLinks.slice(1).map(([path], index) => [path, ['Polarizado (inglés)', 'Recubrimiento cerámico (inglés)', 'Detallado automotriz (inglés)'][index]]),
+ ['/es/servicios/marketing-para-talleres-polarizado', 'Polarizado'],
+ ['/es/servicios/marketing-para-talleres-recubrimiento-ceramico', 'Recubrimiento cerámico'],
+ ['/es/servicios/marketing-para-talleres-detallado', 'Detallado automotriz'],
 ];
 
 export function shopLinks(links) {
