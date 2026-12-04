@@ -39,7 +39,7 @@ jobs:
           git merge-base --is-ancestor "$APPROVED_SHA" origin/main
           echo "EXPECTED_MAIN_SHA=$(git rev-parse origin/main)" >> "$GITHUB_ENV"
           if [ "$RELEASE_MODE" = candidate ]; then test "$(git rev-parse origin/main)" = "$APPROVED_SHA"; fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
           cache: npm
