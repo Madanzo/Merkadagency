@@ -1,11 +1,23 @@
 name: Informational website checks
 on:
+  # CAM-463: markdown-only PRs skip these checks. No test or build reads a .md
+  # file. Pushes are never path-filtered: scripts/seo/release-gate.mjs requires
+  # a successful main-push run of this workflow for the exact SHA it releases.
   pull_request:
+    paths:
+      - '**'
+      - '!**/*.md'
   push:
     branches: [main, codex/seo-informational-oct20]
 permissions:
   contents: read
   actions: read
+# CAM-463: a new push to a PR cancels that PR's older run. Push runs are never
+# cancelled (each gets its own group via run_id), so every main SHA keeps the
+# run the release gate looks for.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   static-site:
     runs-on: ubuntu-latest
