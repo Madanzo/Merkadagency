@@ -18,3 +18,22 @@ network_access = false
 # documented filesystem deny-globs did not block reads in codex-cli 0.130.0.
 # Until that is fixed and confirmed, the rule in AGENTS.md ("never read secret
 # files") and the gitignore entries are the guardrail for Codex.
+
+# Project-scoped MCP servers (CAM-422). See docs/MCP.md.
+[mcp_servers.firebase]
+command = "npx"
+args = ["-y", "firebase-tools@15.38.1", "mcp"]
+
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp/oauth"
+
+[mcp_servers.cloudflare]
+url = "https://mcp.cloudflare.com/mcp"
+
+[mcp_servers.github]
+url = "https://api.githubcopilot.com/mcp/"
+http_headers = { "X-MCP-Toolsets" = "repos,issues,pull_requests,actions", "X-MCP-Readonly" = "true" }
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@0.0.86", "--isolated"]
