@@ -76,3 +76,5 @@ server/serviceAccountKey*.json
 # Local agent config (CAM-454): copy .mcp.example.json to .mcp.json locally
 .claude/settings.local.json
 .mcp.json
+# Narrow exception (CAM-422): track the secret-free project-scoped .mcp.json
+!.mcp.json

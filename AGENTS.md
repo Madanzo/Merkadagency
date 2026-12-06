@@ -44,6 +44,7 @@ Rules: add your row when you start, **before** editing. Check this table and ope
 |---|---|---|---|---|---|
 | CAM-424 | — | `seo-batch-2-cam-424` | — | existing PR #25 | 2026-12-03 10:10 PM CT |
 | CAM-454 | Claude Code | `cam-454/security-baseline` | .mcp.json, .claude/, .codex/, .agents/rules/, .github/, .gitignore, .pre-commit-config.yaml, AGENTS.md, docs/ | PR #27 open (draft) | 2026-12-04 |
+| CAM-422 | Antigravity | `cam-422/project-mcp-config` | .mcp.json, .codex/config.toml, .agents/mcp_config.json, docs/MCP.md, .gitignore, AGENTS.md | in progress | 2026-12-06 03:10 AM CT |
 
 Verified open as of 2026-12-03 10:10 PM CT. Related tickets in that PR: CAM-430, CAM-431, CAM-432, CAM-433.
 
